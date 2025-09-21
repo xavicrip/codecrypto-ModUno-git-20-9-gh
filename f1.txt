@@ -1,0 +1,5 @@
+total 0
+drwxr-xr-x  4 xavicrip  staff  128 Sep 20 20:57 .
+drwxr-xr-x  3 xavicrip  staff   96 Sep 20 20:46 ..
+drwxr-xr-x  9 xavicrip  staff  288 Sep 20 20:47 .git
+-rw-r--r--  1 xavicrip  staff    0 Sep 20 20:57 f1.txt
